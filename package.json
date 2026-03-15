@@ -22,7 +22,7 @@
     "eslint": "8.38.0",
     "eslint-config-next": "13.3.0",
     "firebase": "^9.21.0",
-    "multer": "^1.4.5-lts.1",
+    "multer": "^2.1.1",
     "next": "13.3.0",
     "next-auth": "^4.22.1",
     "next-connect": "^1.0.0",
